@@ -1,0 +1,11 @@
+{
+    "vocab_size": 994,
+    "max_len": 16,
+    "embedding_dim": 64,
+    "dense_units": 64,
+    "dropout_rate": 0.2,
+    "standardization": "lower_and_strip_punctuation",
+    "split": "whitespace",
+    "num_classes": 18,
+    "confidence_threshold": 0.6
+}
